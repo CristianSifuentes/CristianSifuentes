@@ -1,10 +1,3 @@
-# Hello, I'm Cristian
-
-**Senior software engineer building calm, scalable systems — from the cloud to the edge.**
-
-I design and grow production-grade software — APIs, platforms and tools — with a focus on clarity, longevity and real-world impact.
-
----
 
 ## Software as a living organism
 
