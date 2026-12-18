@@ -1,28 +1,34 @@
 ## Ideas as living organisms
 
-Inspired by Alan Kay's view of biology — millions of independent cells that cooperate by sending messages instead of a single rigid machine — I see ideas the same way: small, autonomous pieces that connect, exchange signals and grow into something larger without breaking. Ideas that **sense, think and react**.
+Inspired by Alan Kay's view of biology — millions of independent cells that cooperate by sending messages instead of a single rigid machine — I see ideas the same way: small, autonomous pieces that connect, exchange signals and grow into something larger without breaking. Ideas that **divide, specialize, cooperate and evolve**.
 
 ```mermaid
 flowchart TB
     IDEA((idea))
-    SEN[senses]
-    PER[perception]
-    NER[nervous system]
-    CEL[cells]
+
+    subgraph COLONY[colony]
+        direction LR
+        C1((cell)) <-->|signals| C2((cell))
+    end
+
+    TIS(tissue)
+    ORG(organ)
+    LIFE(organism)
     IMM{{immune system}}
+    NEW((new ideas))
 
-    IDEA -->|is born| SEN
-    SEN -->|feels| PER
-    PER -->|understands| NER
-    NER <-->|signals| CEL
-    CEL -.->|grows| IDEA
-    IMM -.- NER
-    IMM -.- CEL
+    IDEA -->|divides| COLONY
+    COLONY -->|multiplies| TIS
+    TIS -->|specializes| ORG
+    ORG -->|cooperates| LIFE
+    LIFE -.->|evolves| NEW
+    IMM -.-|protects| LIFE
 
-    classDef organ fill:#ffffff,stroke:#222222,stroke-width:1px,color:#111111
+    classDef membrane fill:#ffffff,stroke:#222222,stroke-width:1px,color:#111111
     classDef seed fill:#111111,stroke:#888888,stroke-width:2px,color:#ffffff
-    class SEN,PER,NER,CEL,IMM organ
-    class IDEA seed
+    class C1,C2,TIS,ORG,LIFE,IMM membrane
+    class IDEA,NEW seed
+    style COLONY fill:none,stroke:#888888,stroke-width:1px,stroke-dasharray:4
 ```
 
 ---
