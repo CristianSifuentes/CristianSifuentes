@@ -33,7 +33,7 @@ flowchart TB
 
 ---
 
-## Expertise: AI × IoT
+## AI × IoT
 
 - I build computer vision solutions with **Python, OpenCV and YOLO** for real-time detection of people, objects and events
 - I design video pipelines over **RTSP / ONVIF** with edge inference on GPUs
