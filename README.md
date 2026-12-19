@@ -33,13 +33,27 @@ flowchart TB
 
 ---
 
-## AI × IoT
+## AI Software Engineer
 
-- I build computer vision solutions with **Python, OpenCV and YOLO** for real-time detection of people, objects and events
-- I design video pipelines over **RTSP / ONVIF** with edge inference on GPUs
-- I implement IoT telemetry with **MQTT** and **Node-RED**
-- I deliver time-series data and live dashboards over **WebSockets**
-- I turn operational signals into **automated, preventive alerts**
+From logic and probability to models that learn, see, read and reason in production. I work across the full AI lifecycle: from the fundamentals of programming and mathematics to training, deploying and operating models with modern tools and practices.
+
+- **Foundations** — logical thinking, statistics and probability, linear algebra (PCA, SVD), Python (OOP, virtual environments, PEP 8, unit testing), SQL and Git
+- **Machine learning** — supervised and unsupervised learning, linear regression, decision trees and random forests with scikit-learn, and end-to-end data science projects
+- **Deep learning** — neural networks with TensorFlow and PyTorch
+- **Vision & language** — computer vision with Python; natural language processing with NLTK, text classification and Hugging Face
+- **Language models** — LLM fundamentals, prompt engineering, Claude API and OpenAI API
+- **AI systems on Azure** — Retrieval-Augmented Generation (RAG) and Model Context Protocol (MCP) with Microsoft Azure
+- **MLOps** — taking machine learning models from experiment to production: deployment, optimization and hands-on production labs
+- **AI-assisted engineering** — AI tools for developers, autonomous agents like Devin, and applied software architecture
+
+## Internet of Things
+
+Down to the silicon. I work from electronics fundamentals to advanced microcontroller programming, connecting the physical world to software.
+
+- **Electronics** — electricity and electronics fundamentals, circuit basics and circuit design
+- **Microcontrollers** — Arduino, ESP32 and PIC programmed in C
+- **Connectivity** — IoT communication protocols and long-range networks with LoRa
+- **Low-level programming** — C (functions, control flow) and data structures and algorithms
 
 ---
 
