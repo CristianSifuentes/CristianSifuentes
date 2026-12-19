@@ -51,8 +51,9 @@ From logic and probability to models that learn, see, read and reason in product
 Down to the silicon. I work from electronics fundamentals to advanced microcontroller programming, connecting the physical world to software.
 
 - **Electronics** — electricity and electronics fundamentals, circuit basics and circuit design
-- **Microcontrollers** — Arduino, ESP32 and PIC programmed in C
-- **Connectivity** — IoT communication protocols and long-range networks with LoRa
+- **Microcontrollers** — Arduino, ESP32 and PIC programmed in C; ESP-IDF and FreeRTOS for real-time tasks, storage, digital and analog I/O and PWM
+- **Connectivity** — IoT communication protocols, WiFi and long-range LoRa networks, event loops and embedded HTTP servers
+- **Smart devices** — web applications that control hardware, like a smart light dimmed over HTTP from an ESP32
 - **Low-level programming** — C (functions, control flow) and data structures and algorithms
 
 ---
