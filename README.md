@@ -33,41 +33,47 @@ flowchart TB
 
 ---
 
-## AI Software Engineer
+## Stack
 
-From logic and probability to models that learn, see, read and reason in production. I work across the full AI lifecycle: from the fundamentals of programming and mathematics to training, deploying and operating models with modern tools and practices.
+**C# and .NET at the core. TypeScript for the web. Rust where every cycle counts.**
 
-- **Foundations** — logical thinking, statistics and probability, linear algebra (PCA, SVD), Python (OOP, virtual environments, PEP 8, unit testing), SQL and Git
-- **Machine learning** — supervised and unsupervised learning, linear regression, decision trees and random forests with scikit-learn, and end-to-end data science projects
-- **Deep learning** — neural networks with TensorFlow and PyTorch
-- **Vision & language** — computer vision with Python; natural language processing with NLTK, text classification and Hugging Face
-- **Language models** — LLM fundamentals, prompt engineering, Claude API and OpenAI API
-- **AI systems on Azure** — Retrieval-Augmented Generation (RAG) and Model Context Protocol (MCP) with Microsoft Azure
-- **MLOps** — taking machine learning models from experiment to production: deployment, optimization and hands-on production labs
-- **AI-assisted engineering** — AI tools for developers, autonomous agents like Devin, and applied software architecture
+---
 
-## Internet of Things
+## AI, natively in .NET
 
-Down to the silicon. I work from electronics fundamentals to advanced microcontroller programming, connecting the physical world to software.
+From logic and probability to models that learn, see, read and reason in production — built in C#, layer by layer, across the full AI lifecycle.
 
-- **Electronics** — electricity and electronics fundamentals, circuit basics and circuit design
-- **Microcontrollers** — Arduino, ESP32 and PIC programmed in C; ESP-IDF and FreeRTOS for real-time tasks, storage, digital and analog I/O and PWM
-- **Connectivity** — IoT communication protocols, WiFi and long-range LoRa networks, event loops and embedded HTTP servers
-- **Smart devices** — web applications that control hardware, like a smart light dimmed over HTTP from an ESP32
-- **Low-level programming** — C (functions, control flow) and data structures and algorithms
+- **Foundations** — Microsoft.Extensions.AI (`IChatClient`, `IEmbeddingGenerator`) with middleware for telemetry, caching, rate limiting, routing and failover; Microsoft.Extensions.VectorData and Microsoft.ML.Tokenizers
+- **Orchestration & agents** — Semantic Kernel plugins, memory and Model Context Protocol (MCP); Microsoft Agent Framework for multi-agent workflows
+- **Retrieval (RAG)** — document ingestion and chunking, and vector search with Azure AI Search, Qdrant, Milvus or pgvector
+- **Local inference & deep learning** — ONNX Runtime and ONNX Runtime GenAI with hardware acceleration (CUDA, DirectML); TorchSharp and TensorFlow.NET for neural networks in C#
+- **Classic & probabilistic ML** — ML.NET for regression, classification, clustering, anomaly detection and recommendations, with AutoML and Model Builder; Infer.NET for Bayesian inference
+- **Cloud models** — Azure AI Foundry and the Azure AI Inference SDK, plus the Claude and OpenAI APIs
+- **Bridges** — models trained in Python (scikit-learn, PyTorch, TensorFlow) served from .NET through ONNX
+
+## IoT, natively in .NET
+
+Down to the silicon, in C#. From reading a pin on a board to orchestrating fleets of devices in the cloud.
+
+- **Hardware access** — System.Device.Gpio for GPIO, I2C, SPI, PWM and serial; Iot.Device.Bindings for displays, LED matrices, sensors and pin expanders
+- **Boards & microcontrollers** — Raspberry Pi and Linux ARM/ARM64 boards; .NET nanoFramework and Meadow where full .NET doesn't fit
+- **Edge** — Azure IoT Edge modules in C# for business logic, analytics and inference close to the device
+- **Cloud & telemetry** — Azure IoT Hub and IoT Central for bidirectional messaging, device lifecycle and Device Update; MQTTnet and AMQP clients publishing to Mosquitto, AWS IoT or ThingsBoard
+- **Electronics & firmware** — circuit design, Arduino and ESP32 (ESP-IDF, FreeRTOS) in C
+- **Concurrency by design** — coordinated, thread-safe access to buses and pins
 
 ---
 
 ## This space is where I
 
 - Ship ideas as working products
-- Explore architecture, AI, IoT and cloud systems
+- Explore .NET architecture, AI, IoT and cloud systems
 - Publish notes, experiments and technical essays
 - Turn complex problems into simple, reliable solutions
 
 ## What you'll find here
 
-- Real-world .NET, JS, Python, Go, Rust & cloud projects
+- Real-world .NET, TypeScript and Rust projects on the cloud and at the edge
 - Architectural experiments and reference implementations, like [MultiTenantApi.Secure](https://github.com/CristianSifuentes/MultiTenantApi.Secure), [TechNotes](https://github.com/CristianSifuentes/TechNotes) and [DotLuv](https://github.com/CristianSifuentes/DotLuv)
 - Tools, templates and developer utilities
 - Public notes from things I'm actively learning
